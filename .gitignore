@@ -1,0 +1,24 @@
+# Abaqus temp files
+*.lck
+*.log
+*.dat
+*.msg
+*.sta
+*.com
+*.sim
+*.prt
+*.ipm
+_temp_extractor_*.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller build artifacts
+_build_tmp/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
